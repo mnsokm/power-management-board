@@ -81,7 +81,7 @@ At a hypothetical 500 mA load, regulating **5 V → 3.3 V** dissipates **0.85 W*
 
 ## Component selection and calculations
 
-My selection process began with the **Texas Instruments LM2596 datasheet**, rather than choosing components from isolated textbook equations. I used the regulator-specific design procedures to identify suitable values, selected real parts, and then checked electrical stresses against the Bourns, Panasonic, and STMicroelectronics specifications. The detailed original procedure is preserved in [the component-selection handoff](docs/LM2596_Buck_Design_Handoff.pdf).
+My selection process began with the **Texas Instruments LM2596 datasheet**, rather than choosing components from isolated textbook equations. I used the regulator-specific design procedures to identify suitable values, selected real parts, and then checked electrical stresses against the Bourns, Panasonic, and STMicroelectronics specifications. 
 
 ### Original requirements versus later 2 A evaluation
 
@@ -323,14 +323,13 @@ The temporary **1 Ω input resistor was a troubleshooting measure, not an intend
 PMM/
 ├── README.md
 ├── media/
-│   ├── demo/pmm-demonstration.mp4
-│   ├── demo/pmm-preview.gif
-│   ├── photos/                 # Assembled PCB and bench testing
-│   ├── schematics/            # Screenshots of four design sheets
-│   ├── pcb/                   # Layout and 4-layer stackup
-│   └── tests/                 # DCM / snubber evidence
-└── docs/
-    └── LM2596_Buck_Design_Handoff.pdf
+    ├── demo/pmm-demonstration.mp4
+    ├── demo/pmm-preview.gif
+    ├── assembly/                 # Assembled PCB and bench testing
+    ├── schematics/            # Screenshots of four design sheets
+    ├── pcb/                   # Layout and 4-layer stackup
+    └── tests/                 # DCM / snubber evidence
+
 ```
 
 **Design and test tools:** Altium Designer (schematic capture and PCB layout), **Digilent Analog Discovery 2 / WaveForms** (bench measurements), Arduino IDE / C++ (ESP32 firmware), manufacturer datasheets, and soldering/assembly tools. The firmware source, native Altium project files, Gerbers, and complete test datasets should be added to this repository if/when exported; **they are not included in the present documentation bundle**.
@@ -341,7 +340,7 @@ PMM/
 2. [Bourns — SRR1210 series](https://www.bourns.com/docs/Product-Datasheets/SRR1210.pdf): 68 µH shielded inductor ratings.
 3. [Panasonic — EEUTP1E471L](https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUTP1E471L): 470 µF / 25 V capacitor, ripple-current and impedance specifications.
 4. [STMicroelectronics — STPS340](https://www.st.com/resource/en/datasheet/stps340.pdf): freewheeling Schottky diode specifications.
-5. [Component Selection & Design Handoff](docs/LM2596_Buck_Design_Handoff.pdf): detailed record of the **original 1.5 A design process** and subsequent debugging changes.
+
 
 ---
 
