@@ -15,7 +15,7 @@ The purpose of this project was to build a reusable DC power module for electron
 
 ## Demonstration
 
-https://github.com/user-attachments/assets/59ed19a8-3a4d-46e2-8423-97d76e8014a2
+https://github.com/user-attachments/assets/1ee7c7f8-ac37-4b38-817d-eb70dc5585e7
 
 <!-- To show a full inline video player on GitHub (as in the Audio Amplifier repository), upload the MP4 in GitHub's README web editor and replace this link with the resulting GitHub user-attachments URL on its own line. A repository-relative MP4 link may open in a player or download, depending on the browser. -->
 
