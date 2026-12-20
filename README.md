@@ -5,7 +5,7 @@
 The purpose of this project was to build a reusable DC power module for electronics prototyping—and, equally importantly, to work through the complete engineering process: interpreting regulator datasheets, selecting and checking components, designing for low-noise switching, assembling the hardware, and using oscilloscope measurements to investigate unexpected behavior.
 
 <p align="center">
-  <img src="media/photos/assembled-board.webp" alt="Assembled PMM four-layer PCB during bench testing" width="590">
+  <img src="media/assembly/assembled-board.webp" alt="Assembled PMM four-layer PCB during bench testing" width="590">
 </p>
 
 ## Demonstration
