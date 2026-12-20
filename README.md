@@ -1,8 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36621993/README.1.md)
-# Power Management Board
-
-This is about power, boards, and the management within.
-
 # Power Management Module (PMM)
 
 **A custom four-layer PCB power-supply prototype with adjustable and fixed buck converters, a 3.3 V LDO, output protection, analog sensing, and ESP32-based monitoring.**
