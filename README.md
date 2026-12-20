@@ -250,7 +250,7 @@ The original ESP32's ADC nonlinearity/noise is a known design consideration, but
 ## Testing and experimental findings
 
 <p align="center">
-  <img src="media/photos/bench-testing.webp" alt="PMM assembled PCB connected to test leads during bench experiments" width="500">
+  <img src="media/assembly/bench-testing.webp" alt="PMM assembled PCB connected to test leads during bench experiments" width="500">
 </p>
 
 ### Load testing and output-voltage sag
@@ -325,7 +325,7 @@ PMM/
 ├── media/
     ├── demo/pmm-demonstration.mp4
     ├── demo/pmm-preview.gif
-    ├── assembly/                 # Assembled PCB and bench testing
+    ├── assembly/              # Assembled PCB and bench testing
     ├── schematics/            # Screenshots of four design sheets
     ├── pcb/                   # Layout and 4-layer stackup
     └── tests/                 # DCM / snubber evidence
