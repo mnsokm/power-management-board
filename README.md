@@ -1,5 +1,12 @@
 # Power Management Module (PMM)
 
+
+![PCB Design](https://img.shields.io/badge/PCB_Design-Altium_Designer-goldenrod)
+![Fabrication](https://img.shields.io/badge/Fabrication-JLCPCB-blue)
+![Testing](https://img.shields.io/badge/Testing-Analog_Discovery_2-green)
+![Firmware](https://img.shields.io/badge/Firmware-Arduino_IDE-teal)
+
+
 **A custom four-layer PCB power-supply prototype with adjustable and fixed buck converters, a 3.3 V LDO, output protection, analog sensing, and ESP32-based monitoring.**
 
 The purpose of this project was to build a reusable DC power module for electronics prototyping—and, equally importantly, to work through the complete engineering process: interpreting regulator datasheets, selecting and checking components, designing for low-noise switching, assembling the hardware, and using oscilloscope measurements to investigate unexpected behavior.
